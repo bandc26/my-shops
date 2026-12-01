@@ -7,4 +7,4 @@ Online shops built by the **Startup Studio**: a team of AI agents in n8n (a co-f
 | **.github** |  | [Open](https://bandc26.github.io/my-shops/.github/) |
 | **Leaf & Cloud** | Tea moments, calm days – Curated teas for a peaceful pause, wherever you are. | [Open](https://bandc26.github.io/my-shops/leaf-cloud/) |
 
-_Updated automatically: 2026-12-01 11:37_
+_Updated automatically: 2026-12-01 11:39_
